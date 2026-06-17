@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ezras Ikom | Tienda online",
+  title: "Esdras Ecom | Tienda online",
   description:
-    "Ezras Ikom ofrece productos practicos, pedidos organizados y atencion clara para compras online.",
+    "Esdras Ecom ofrece productos practicos, pedidos organizados y atencion clara para compras online.",
 };
 
 export default function RootLayout({

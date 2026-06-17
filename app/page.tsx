@@ -1,11 +1,11 @@
 import Image from "next/image";
 
 const business = {
-  name: "Ezras Ikom",
+  name: "Esdras Ecom",
   legalName: "ESDRAS ECOM LLC",
   address: "6175 Adriatic Way, West Palm Beach, FL 33413",
   phone: "+1 786 268 9408",
-  email: "Correo pendiente",
+  email: "info@esdrasecom.lat",
 };
 
 const navItems = [
@@ -72,10 +72,10 @@ export default function Home() {
         <div className="mx-auto flex min-h-20 max-w-7xl items-center justify-between gap-5 px-4 sm:px-6 lg:px-8">
           <a href="#" className="flex items-center gap-3" aria-label={business.name}>
             <span className="grid size-11 place-items-center bg-[#0e7c66] text-lg font-black text-white">
-              EI
+              EE
             </span>
             <span className="max-w-48 text-sm font-black uppercase leading-4 tracking-[0.14em] sm:max-w-none">
-              Ezras Ikom
+              Esdras Ecom
             </span>
           </a>
 
@@ -116,7 +116,7 @@ export default function Home() {
               Compras practicas para un dia mas simple.
             </h1>
             <p className="mt-7 max-w-2xl text-lg leading-8 text-white/82">
-              Ezras Ikom conecta productos utiles, atencion clara y pedidos
+              Esdras Ecom conecta productos utiles, atencion clara y pedidos
               organizados para personas que quieren comprar sin vueltas y con
               informacion confiable.
             </p>
