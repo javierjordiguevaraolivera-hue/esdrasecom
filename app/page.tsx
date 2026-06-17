@@ -1,10 +1,11 @@
 import Image from "next/image";
 
 const business = {
-  name: "Perdomo General Maintenance, Inc",
-  address: "3528 Palomino Dr, Lake Worth, FL 33462",
-  phone: "+1 786 265 9785",
-  email: "info@perdomogeneralmaintenance.online",
+  name: "Ezras Ikom",
+  legalName: "ESDRAS ECOM LLC",
+  address: "6175 Adriatic Way, West Palm Beach, FL 33413",
+  phone: "+1 786 268 9408",
+  email: "Correo pendiente",
 };
 
 const navItems = [
@@ -16,71 +17,71 @@ const navItems = [
 
 const services = [
   {
-    title: "Carros",
-    text: "Mantenimiento preventivo, diagnostico, motor, frenos, suspension y revision general.",
+    title: "Catalogo",
+    text: "Seleccion de productos utiles para el hogar, el trabajo y la vida diaria con informacion clara para comprar con confianza.",
     image:
-      "https://images.unsplash.com/photo-1775590766345-c117265f0c1b?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85",
   },
   {
-    title: "Motos",
-    text: "Ajustes mecanicos, revision de motor, transmision, llantas, cadena y sistemas de seguridad.",
+    title: "Pedidos",
+    text: "Proceso de compra sencillo, confirmacion ordenada y seguimiento para que cada pedido llegue con buena comunicacion.",
     image:
-      "https://images.unsplash.com/photo-1771402629439-8fc1c7547784?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1586880244386-8b3e34c8382c?auto=format&fit=crop&w=1200&q=85",
   },
   {
-    title: "Camiones y Trocas",
-    text: "Servicio para vehiculos de trabajo, inspeccion, reparaciones programadas y soporte general.",
+    title: "Envios",
+    text: "Coordinacion de entregas, actualizaciones de estado y soporte para mantener cada compra bien encaminada.",
     image:
-      "https://images.unsplash.com/photo-1708449474154-e76585464b5e?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=85",
   },
   {
-    title: "Tractores",
-    text: "Mantenimiento de equipos pesados, componentes mecanicos, fluidos y revisiones operativas.",
+    title: "Atencion",
+    text: "Acompanamiento antes y despues de la compra para resolver dudas sobre productos, pagos y disponibilidad.",
     image:
-      "https://images.unsplash.com/photo-1770656505709-fd97236989b9?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=1200&q=85",
   },
 ];
 
 const faqs = [
   {
-    question: "Que tipo de vehiculos atienden?",
+    question: "Que tipo de productos ofrecen?",
     answer:
-      "Trabajamos con carros, motos, camiones, trocas, tractores y vehiculos de trabajo que necesitan mantenimiento general.",
+      "Trabajamos con productos de uso cotidiano, articulos para el hogar y opciones practicas que se organizan por disponibilidad.",
   },
   {
-    question: "Puedo solicitar una revision antes de reparar?",
+    question: "Puedo consultar antes de comprar?",
     answer:
-      "Si. Primero se revisa el estado del vehiculo para identificar prioridades, piezas necesarias y el alcance del servicio.",
+      "Si. Puedes pedir informacion del producto, disponibilidad, tiempos estimados y detalles importantes antes de confirmar.",
   },
   {
-    question: "Hacen mantenimiento preventivo?",
+    question: "Tienen soporte para pedidos?",
     answer:
-      "Si. Podemos revisar fluidos, frenos, motor, llantas, suspension y otros puntos clave para reducir paradas inesperadas.",
+      "Si. Damos seguimiento a consultas, confirmaciones, pagos y estado general de los pedidos realizados.",
   },
   {
-    question: "Como agendo un servicio?",
+    question: "Como hago contacto?",
     answer:
-      "Puedes llamar, escribir por correo o usar cualquiera de los botones del sitio. Los botones estan preparados como enlaces temporales.",
+      "Puedes usar los botones del sitio, escribir por correo o llamar cuando los datos oficiales queden conectados al dominio.",
   },
 ];
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#f5f2eb] text-[#171b1f]">
-      <header className="sticky top-0 z-40 border-b border-black/10 bg-[#f5f2eb]/95 backdrop-blur">
+    <main className="min-h-screen bg-[#eef5f3] text-[#13201c]">
+      <header className="sticky top-0 z-40 border-b border-black/10 bg-[#eef5f3]/95 backdrop-blur">
         <div className="mx-auto flex min-h-20 max-w-7xl items-center justify-between gap-5 px-4 sm:px-6 lg:px-8">
           <a href="#" className="flex items-center gap-3" aria-label={business.name}>
-            <span className="grid size-11 place-items-center bg-[#c92f1b] text-lg font-black text-white">
-              PG
+            <span className="grid size-11 place-items-center bg-[#0e7c66] text-lg font-black text-white">
+              EI
             </span>
             <span className="max-w-48 text-sm font-black uppercase leading-4 tracking-[0.14em] sm:max-w-none">
-              Perdomo General Maintenance
+              Ezras Ikom
             </span>
           </a>
 
-          <nav className="hidden items-center gap-7 text-xs font-black uppercase tracking-[0.14em] text-[#4c5359] lg:flex">
+          <nav className="hidden items-center gap-7 text-xs font-black uppercase tracking-[0.14em] text-[#4b5f59] lg:flex">
             {navItems.map((item) => (
-              <a key={item.label} href={item.href} className="hover:text-[#c92f1b]">
+              <a key={item.label} href={item.href} className="hover:text-[#0e7c66]">
                 {item.label}
               </a>
             ))}
@@ -88,70 +89,70 @@ export default function Home() {
 
           <a
             href="#"
-            className="inline-flex h-11 items-center justify-center bg-[#171b1f] px-5 text-xs font-black uppercase tracking-[0.14em] text-white hover:bg-[#c92f1b]"
+            className="inline-flex h-11 items-center justify-center bg-[#13201c] px-5 text-xs font-black uppercase tracking-[0.14em] text-white hover:bg-[#0e7c66]"
           >
-            Cotizar
+            Comprar
           </a>
         </div>
       </header>
 
       <section className="relative min-h-[calc(100vh-80px)] overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1770656505709-fd97236989b9?auto=format&fit=crop&w=2200&q=85"
-          alt="Manos trabajando en el mantenimiento de un motor"
+          src="https://images.unsplash.com/photo-1556742111-a301076d9d18?auto=format&fit=crop&w=2200&q=85"
+          alt="Persona preparando una compra en linea"
           fill
           priority
           sizes="100vw"
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,12,14,0.88),rgba(10,12,14,0.58)_47%,rgba(10,12,14,0.18))]" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(12,25,22,0.88),rgba(12,25,22,0.58)_47%,rgba(12,25,22,0.18))]" />
 
         <div className="relative z-10 mx-auto flex min-h-[calc(100vh-80px)] max-w-7xl items-center px-4 py-16 sm:px-6 lg:px-8">
           <div className="max-w-3xl text-white">
-            <p className="mb-5 text-xs font-black uppercase tracking-[0.28em] text-[#f7b23b]">
-              Mantenimiento general vehicular
+            <p className="mb-5 text-xs font-black uppercase tracking-[0.28em] text-[#f2b84b]">
+              Tienda online y soluciones de compra
             </p>
             <h1 className="text-5xl font-black uppercase leading-[0.95] sm:text-6xl lg:text-7xl">
-              Servicio fuerte para vehiculos que trabajan duro.
+              Compras practicas para un dia mas simple.
             </h1>
             <p className="mt-7 max-w-2xl text-lg leading-8 text-white/82">
-              Mantenimiento de carros, motos, camiones, tractores y trocas con
-              enfoque en diagnostico claro, reparaciones ordenadas y trabajo
-              confiable para el dia a dia.
+              Ezras Ikom conecta productos utiles, atencion clara y pedidos
+              organizados para personas que quieren comprar sin vueltas y con
+              informacion confiable.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#"
-                className="inline-flex h-12 items-center justify-center bg-[#c92f1b] px-7 text-sm font-black uppercase tracking-[0.14em] text-white hover:bg-[#f7b23b] hover:text-[#171b1f]"
+                className="inline-flex h-12 items-center justify-center bg-[#0e7c66] px-7 text-sm font-black uppercase tracking-[0.14em] text-white hover:bg-[#f2b84b] hover:text-[#13201c]"
               >
-                Solicitar servicio
+                Ver productos
               </a>
               <a
-                href="#"
-                className="inline-flex h-12 items-center justify-center border border-white/70 px-7 text-sm font-black uppercase tracking-[0.14em] text-white hover:border-[#f7b23b] hover:text-[#f7b23b]"
+                href="#servicios"
+                className="inline-flex h-12 items-center justify-center border border-white/70 px-7 text-sm font-black uppercase tracking-[0.14em] text-white hover:border-[#f2b84b] hover:text-[#f2b84b]"
               >
-                Ver servicios
+                Como funciona
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="servicios" className="bg-[#f5f2eb] py-16 sm:py-20">
+      <section id="servicios" className="bg-[#eef5f3] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 grid gap-6 lg:grid-cols-[0.8fr_1fr] lg:items-end">
             <div>
-              <p className="text-xs font-black uppercase tracking-[0.26em] text-[#c92f1b]">
+              <p className="text-xs font-black uppercase tracking-[0.26em] text-[#0e7c66]">
                 Servicios
               </p>
               <h2 className="mt-3 text-4xl font-black uppercase leading-none sm:text-5xl">
-                Mantenimiento para toda la flota.
+                Compra, recibe y consulta facil.
               </h2>
             </div>
-            <p className="max-w-2xl text-base leading-7 text-[#535b62] lg:justify-self-end">
-              Atendemos vehiculos personales, comerciales y de trabajo pesado
-              con revisiones practicas, ajustes mecanicos y soporte para que
-              cada unidad vuelva lista a la carretera o al campo.
+            <p className="max-w-2xl text-base leading-7 text-[#526660] lg:justify-self-end">
+              Mantenemos una experiencia directa: productos bien presentados,
+              comunicacion sencilla y soporte para que cada compra avance con
+              orden desde la consulta hasta la entrega.
             </p>
           </div>
 
@@ -159,9 +160,9 @@ export default function Home() {
             {services.map((service) => (
               <article
                 key={service.title}
-                className="group overflow-hidden border border-black/10 bg-white shadow-[0_18px_45px_rgba(23,27,31,0.08)]"
+                className="group overflow-hidden border border-black/10 bg-white shadow-[0_18px_45px_rgba(19,32,28,0.08)]"
               >
-                <div className="relative aspect-[4/3] overflow-hidden bg-[#d7d2c7]">
+                <div className="relative aspect-[4/3] overflow-hidden bg-[#cfe1dc]">
                   <Image
                     src={service.image}
                     alt={`Servicio de mantenimiento de ${service.title}`}
@@ -172,14 +173,14 @@ export default function Home() {
                 </div>
                 <div className="p-5">
                   <h3 className="text-2xl font-black uppercase">{service.title}</h3>
-                  <p className="mt-3 min-h-24 text-sm leading-6 text-[#535b62]">
+                  <p className="mt-3 min-h-24 text-sm leading-6 text-[#526660]">
                     {service.text}
                   </p>
                   <a
                     href="#"
-                    className="mt-5 inline-flex h-10 items-center justify-center bg-[#171b1f] px-4 text-xs font-black uppercase tracking-[0.14em] text-white hover:bg-[#c92f1b]"
+                    className="mt-5 inline-flex h-10 items-center justify-center bg-[#13201c] px-4 text-xs font-black uppercase tracking-[0.14em] text-white hover:bg-[#0e7c66]"
                   >
-                    Pedir revision
+                    Consultar
                   </a>
                 </div>
               </article>
@@ -188,10 +189,10 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="preguntas" className="bg-[#172127] py-16 text-white sm:py-20">
+      <section id="preguntas" className="bg-[#17332d] py-16 text-white sm:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.78fr_1fr] lg:px-8">
           <div>
-            <p className="text-xs font-black uppercase tracking-[0.26em] text-[#f7b23b]">
+            <p className="text-xs font-black uppercase tracking-[0.26em] text-[#f2b84b]">
               Preguntas frecuentes
             </p>
             <h2 className="mt-3 text-4xl font-black uppercase leading-none sm:text-5xl">
@@ -199,7 +200,7 @@ export default function Home() {
             </h2>
             <a
               href="#"
-              className="mt-8 inline-flex h-12 items-center justify-center bg-[#f7b23b] px-6 text-sm font-black uppercase tracking-[0.14em] text-[#171b1f] hover:bg-white"
+              className="mt-8 inline-flex h-12 items-center justify-center bg-[#f2b84b] px-6 text-sm font-black uppercase tracking-[0.14em] text-[#13201c] hover:bg-white"
             >
               Contactar ahora
             </a>
@@ -221,29 +222,30 @@ export default function Home() {
         </div>
       </section>
 
-      <footer id="contacto" className="bg-[#0d1012] py-10 text-white">
+      <footer id="contacto" className="bg-[#0b1714] py-10 text-white">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 md:grid-cols-[1fr_1.4fr] lg:px-8">
           <div>
             <p className="text-xl font-black uppercase tracking-[0.14em]">
               {business.name}
             </p>
             <p className="mt-3 max-w-sm text-sm leading-6 text-white/68">
-              Mantenimiento general para carros, motos, camiones, tractores,
-              trocas y vehiculos de trabajo.
+              Comercio online enfocado en productos practicos, pedidos
+              organizados y atencion clara para cada cliente.
             </p>
           </div>
 
           <div className="grid gap-5 text-sm leading-6 text-white/76 sm:grid-cols-3">
             <div>
+              <p className="font-black uppercase text-white">Empresa</p>
+              <p className="mt-2">{business.legalName}</p>
+            </div>
+            <div>
               <p className="font-black uppercase text-white">Direccion</p>
               <p className="mt-2">{business.address}</p>
             </div>
             <div>
-              <p className="font-black uppercase text-white">Telefono</p>
+              <p className="font-black uppercase text-white">Contacto</p>
               <p className="mt-2">{business.phone}</p>
-            </div>
-            <div>
-              <p className="font-black uppercase text-white">Correo</p>
               <p className="mt-2 break-words">{business.email}</p>
             </div>
           </div>

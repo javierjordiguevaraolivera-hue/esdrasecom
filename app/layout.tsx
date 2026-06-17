@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Perdomo General Maintenance | Lake Worth, FL",
+  title: "Ezras Ikom | Tienda online",
   description:
-    "Mantenimiento general para carros, motos, camiones, tractores y trocas en Lake Worth, Florida.",
+    "Ezras Ikom ofrece productos practicos, pedidos organizados y atencion clara para compras online.",
 };
 
 export default function RootLayout({
